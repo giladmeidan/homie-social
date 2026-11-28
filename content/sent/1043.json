@@ -1,0 +1,35 @@
+{
+  "reel": 1043,
+  "name": "reel-h043-pick-drill-hours",
+  "batch": "h043",
+  "format": "pick",
+  "slot": "2026-11-28 20",
+  "queued_as": "79a62f8d79c0",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.4
+      ],
+      [
+        "b",
+        5.4,
+        13.8
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      13.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.4,
+      "outro": 11.1
+    }
+  },
+  "sent_at": "2026-11-28T20:11:42+02:00"
+}
