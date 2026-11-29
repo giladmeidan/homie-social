@@ -1,0 +1,33 @@
+{
+  "reel": 1044,
+  "name": "reel-h044-feature-one-reason",
+  "batch": "h044",
+  "format": "feature",
+  "slot": "2026-11-29 13",
+  "queued_as": "072b2ee6d368",
+  "length": 13.3,
+  "warnings": [],
+  "beats": {
+    "dur": 13.3,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        8.4
+      ],
+      [
+        "b",
+        8.4,
+        13.3
+      ]
+    ],
+    "endcard": 11.9,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 8.4,
+      "outro": 11.9
+    }
+  },
+  "sent_at": "2026-11-29T13:11:02+02:00"
+}
