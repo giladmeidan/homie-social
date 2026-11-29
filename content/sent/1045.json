@@ -1,0 +1,35 @@
+{
+  "reel": 1045,
+  "name": "reel-h045-smart-video-muted",
+  "batch": "h045",
+  "format": "smart",
+  "slot": "2026-11-29 20",
+  "queued_as": "5c06ca3dbe54",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.6
+      ],
+      [
+        "b",
+        5.6,
+        13.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.6,
+      "outro": 11.0
+    }
+  },
+  "sent_at": "2026-11-29T20:16:33+02:00"
+}
