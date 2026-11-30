@@ -1,0 +1,35 @@
+{
+  "reel": 1047,
+  "name": "reel-h047-roommate-first-night",
+  "batch": "h047",
+  "format": "roommate",
+  "slot": "2026-11-30 20",
+  "queued_as": "860278405027",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.6
+      ],
+      [
+        "b",
+        6.6,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.2,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-11-30T20:16:43+02:00"
+}
