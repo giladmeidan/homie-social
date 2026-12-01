@@ -1,0 +1,35 @@
+{
+  "reel": 1048,
+  "name": "reel-h048-pain-still-calling",
+  "batch": "h048",
+  "format": "pain",
+  "slot": "2026-12-01 13",
+  "queued_as": "a430d37b6099",
+  "length": 11.2,
+  "warnings": [],
+  "beats": {
+    "dur": 11.2,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.3
+      ],
+      [
+        "b",
+        6.3,
+        11.2
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.35
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.3,
+      "outro": 10.35
+    }
+  },
+  "sent_at": "2026-12-01T13:11:25+02:00"
+}
