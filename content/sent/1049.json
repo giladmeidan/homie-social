@@ -1,0 +1,35 @@
+{
+  "reel": 1049,
+  "name": "reel-h049-roommate-shared-shelf",
+  "batch": "h049",
+  "format": "roommate",
+  "slot": "2026-12-01 20",
+  "queued_as": "0c0099bbda26",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.6
+      ],
+      [
+        "b",
+        5.6,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.4,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-01T20:14:51+02:00"
+}
