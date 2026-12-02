@@ -1,0 +1,35 @@
+{
+  "reel": 1050,
+  "name": "reel-h050-pick-washing-machine",
+  "batch": "h050",
+  "format": "pick",
+  "slot": "2026-12-02 13",
+  "queued_as": "df16114a4408",
+  "length": 13.0,
+  "warnings": [],
+  "beats": {
+    "dur": 13.0,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.2
+      ],
+      [
+        "b",
+        5.2,
+        13.0
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.2
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.2,
+      "outro": 10.45
+    }
+  },
+  "sent_at": "2026-12-02T13:10:22+02:00"
+}
