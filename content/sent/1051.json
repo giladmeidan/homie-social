@@ -1,0 +1,35 @@
+{
+  "reel": 1051,
+  "name": "reel-h051-experiment-boker-shabbat",
+  "batch": "h051",
+  "format": "experiment",
+  "slot": "2026-12-02 20",
+  "queued_as": "985079a7e5ed",
+  "length": 12.6,
+  "warnings": [],
+  "beats": {
+    "dur": 12.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.0
+      ],
+      [
+        "b",
+        6.0,
+        12.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      11.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.0,
+      "outro": 10.8
+    }
+  },
+  "sent_at": "2026-12-02T20:10:37+02:00"
+}
