@@ -1,0 +1,35 @@
+{
+  "reel": 1052,
+  "name": "reel-h052-pain-tour-same-hour",
+  "batch": "h052",
+  "format": "pain",
+  "slot": "2026-12-03 13",
+  "queued_as": "2055654cee2e",
+  "length": 11.6,
+  "warnings": [],
+  "beats": {
+    "dur": 11.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        7.0
+      ],
+      [
+        "b",
+        7.0,
+        11.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.7
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.0,
+      "outro": 10.7
+    }
+  },
+  "sent_at": "2026-12-03T13:12:18+02:00"
+}
