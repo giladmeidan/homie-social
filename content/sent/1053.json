@@ -1,0 +1,35 @@
+{
+  "reel": 1053,
+  "name": "reel-h053-pick-only-one-extra",
+  "batch": "h053",
+  "format": "pick",
+  "slot": "2026-12-03 20",
+  "queued_as": "d0a127980e34",
+  "length": 13.0,
+  "warnings": [],
+  "beats": {
+    "dur": 13.0,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.8
+      ],
+      [
+        "b",
+        5.8,
+        13.0
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.2
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.8,
+      "outro": 10.6
+    }
+  },
+  "sent_at": "2026-12-03T20:10:43+02:00"
+}
