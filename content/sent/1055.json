@@ -1,0 +1,33 @@
+{
+  "reel": 1055,
+  "name": "reel-h055-feature-shlosha-chadarim",
+  "batch": "h055",
+  "format": "feature",
+  "slot": "2026-12-04 20",
+  "queued_as": "fc8198fc91f6",
+  "length": 14.0,
+  "warnings": [],
+  "beats": {
+    "dur": 14.0,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.8
+      ],
+      [
+        "b",
+        5.8,
+        14.0
+      ]
+    ],
+    "endcard": 12.6,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.8,
+      "outro": 12.6
+    }
+  },
+  "sent_at": "2026-12-04T20:10:49+02:00"
+}
