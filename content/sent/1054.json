@@ -1,0 +1,35 @@
+{
+  "reel": 1054,
+  "name": "reel-h054-roommate-closed-box",
+  "batch": "h054",
+  "format": "roommate",
+  "slot": "2026-12-04 13",
+  "queued_as": "a837129a9c57",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.3
+      ],
+      [
+        "b",
+        5.3,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.5
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.4,
+      "outro": 9.5
+    }
+  },
+  "sent_at": "2026-12-04T13:16:27+02:00"
+}
