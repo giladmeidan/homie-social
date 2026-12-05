@@ -1,0 +1,33 @@
+{
+  "reel": 1056,
+  "name": "reel-h056-feature-shlosha-kisaot",
+  "batch": "h056",
+  "format": "feature",
+  "slot": "2026-12-05 13",
+  "queued_as": "c42875fdc553",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.9
+      ],
+      [
+        "b",
+        5.9,
+        13.8
+      ]
+    ],
+    "endcard": 12.4,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.9,
+      "outro": 12.4
+    }
+  },
+  "sent_at": "2026-12-05T13:12:08+02:00"
+}
