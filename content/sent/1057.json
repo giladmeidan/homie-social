@@ -1,0 +1,35 @@
+{
+  "reel": 1057,
+  "name": "reel-h057-pick-shower",
+  "batch": "h057",
+  "format": "pick",
+  "slot": "2026-12-05 20",
+  "queued_as": "e95de15b3b9a",
+  "length": 12.8,
+  "warnings": [],
+  "beats": {
+    "dur": 12.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.0
+      ],
+      [
+        "b",
+        6.0,
+        12.8
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.0,
+      "outro": 10.2
+    }
+  },
+  "sent_at": "2026-12-05T20:11:25+02:00"
+}
