@@ -1,0 +1,35 @@
+{
+  "reel": 1061,
+  "name": "reel-h061-roommate-quiet-morning",
+  "batch": "h061",
+  "format": "roommate",
+  "slot": "2026-12-07 20",
+  "queued_as": "7483953a8a72",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        7.0
+      ],
+      [
+        "b",
+        7.0,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.0,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-07T20:09:35+02:00"
+}
