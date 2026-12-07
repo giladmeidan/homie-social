@@ -1,0 +1,35 @@
+{
+  "reel": 1060,
+  "name": "reel-h060-pick-window-cover",
+  "batch": "h060",
+  "format": "pick",
+  "slot": "2026-12-07 13",
+  "queued_as": "9865a2dadd1a",
+  "length": 13.0,
+  "warnings": [],
+  "beats": {
+    "dur": 13.0,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.6
+      ],
+      [
+        "b",
+        5.6,
+        13.0
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.2
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.6,
+      "outro": 10.55
+    }
+  },
+  "sent_at": "2026-12-07T13:10:39+02:00"
+}
