@@ -1,0 +1,35 @@
+{
+  "reel": 1063,
+  "name": "reel-h063-roommate-toilet-paper",
+  "batch": "h063",
+  "format": "roommate",
+  "slot": "2026-12-08 20",
+  "queued_as": "a318779385f9",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.4
+      ],
+      [
+        "b",
+        4.4,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.6,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-08T20:09:05+02:00"
+}
