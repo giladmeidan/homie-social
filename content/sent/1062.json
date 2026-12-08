@@ -1,0 +1,35 @@
+{
+  "reel": 1062,
+  "name": "reel-h062-pain-night-calls",
+  "batch": "h062",
+  "format": "pain",
+  "slot": "2026-12-08 13",
+  "queued_as": "6b3741c1be18",
+  "length": 11.2,
+  "warnings": [],
+  "beats": {
+    "dur": 11.2,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.2
+      ],
+      [
+        "b",
+        6.2,
+        11.2
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.2,
+      "outro": 10.4
+    }
+  },
+  "sent_at": "2026-12-08T13:11:48+02:00"
+}
