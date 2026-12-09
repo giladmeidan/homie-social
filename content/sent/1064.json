@@ -1,0 +1,35 @@
+{
+  "reel": 1064,
+  "name": "reel-h064-pick-laundry-drying",
+  "batch": "h064",
+  "format": "pick",
+  "slot": "2026-12-09 13",
+  "queued_as": "e3deaeec0a1d",
+  "length": 13.0,
+  "warnings": [],
+  "beats": {
+    "dur": 13.0,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.2
+      ],
+      [
+        "b",
+        6.2,
+        13.0
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.2
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.2,
+      "outro": 10.7
+    }
+  },
+  "sent_at": "2026-12-09T13:10:15+02:00"
+}
