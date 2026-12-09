@@ -1,0 +1,35 @@
+{
+  "reel": 1065,
+  "name": "reel-h065-experiment-turtle-wall",
+  "batch": "h065",
+  "format": "experiment",
+  "slot": "2026-12-09 20",
+  "queued_as": "300b56051142",
+  "length": 9.8,
+  "warnings": [],
+  "beats": {
+    "dur": 9.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.6
+      ],
+      [
+        "b",
+        4.6,
+        9.8
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.6,
+      "outro": 6.9
+    }
+  },
+  "sent_at": "2026-12-09T20:10:41+02:00"
+}
