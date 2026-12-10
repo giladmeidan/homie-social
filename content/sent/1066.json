@@ -1,0 +1,35 @@
+{
+  "reel": 1066,
+  "name": "reel-h066-pain-viewing-living-room",
+  "batch": "h066",
+  "format": "pain",
+  "slot": "2026-12-10 13",
+  "queued_as": "71f27208a3fd",
+  "length": 11.2,
+  "warnings": [],
+  "beats": {
+    "dur": 11.2,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.4
+      ],
+      [
+        "b",
+        6.4,
+        11.2
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.4,
+      "outro": 10.4
+    }
+  },
+  "sent_at": "2026-12-10T13:11:01+02:00"
+}
