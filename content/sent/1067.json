@@ -1,0 +1,35 @@
+{
+  "reel": 1067,
+  "name": "reel-h067-pick-room-without",
+  "batch": "h067",
+  "format": "pick",
+  "slot": "2026-12-10 20",
+  "queued_as": "a5f666dbf524",
+  "length": 13.5,
+  "warnings": [],
+  "beats": {
+    "dur": 13.5,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.5
+      ],
+      [
+        "b",
+        6.5,
+        13.5
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.7
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.5,
+      "outro": 10.85
+    }
+  },
+  "sent_at": "2026-12-10T20:11:06+02:00"
+}
