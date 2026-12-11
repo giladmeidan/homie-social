@@ -1,0 +1,33 @@
+{
+  "reel": 1069,
+  "name": "reel-h069-feature-clean-once",
+  "batch": "h069",
+  "format": "feature",
+  "slot": "2026-12-11 20",
+  "queued_as": "93f4fb24bbe3",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.1
+      ],
+      [
+        "b",
+        6.1,
+        13.8
+      ]
+    ],
+    "endcard": 12.4,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.1,
+      "outro": 12.4
+    }
+  },
+  "sent_at": "2026-12-11T20:17:23+02:00"
+}
