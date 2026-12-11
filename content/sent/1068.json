@@ -1,0 +1,35 @@
+{
+  "reel": 1068,
+  "name": "reel-h068-roommate-keys",
+  "batch": "h068",
+  "format": "roommate",
+  "slot": "2026-12-11 13",
+  "queued_as": "11b5a6b3e863",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.4
+      ],
+      [
+        "b",
+        4.4,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.9,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-11T13:09:11+02:00"
+}
