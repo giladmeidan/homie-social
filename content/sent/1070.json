@@ -1,0 +1,33 @@
+{
+  "reel": 1070,
+  "name": "reel-h070-feature-kise-panui",
+  "batch": "h070",
+  "format": "feature",
+  "slot": "2026-12-12 13",
+  "queued_as": "0aa86f15a515",
+  "length": 13.7,
+  "warnings": [],
+  "beats": {
+    "dur": 13.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.8
+      ],
+      [
+        "b",
+        5.8,
+        13.7
+      ]
+    ],
+    "endcard": 12.3,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.8,
+      "outro": 12.3
+    }
+  },
+  "sent_at": "2026-12-12T13:11:26+02:00"
+}
