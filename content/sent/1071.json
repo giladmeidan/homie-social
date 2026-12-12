@@ -1,0 +1,35 @@
+{
+  "reel": 1071,
+  "name": "reel-h071-pick-one-shower-towels",
+  "batch": "h071",
+  "format": "pick",
+  "slot": "2026-12-12 20",
+  "queued_as": "3b15a2989933",
+  "length": 12.4,
+  "warnings": [],
+  "beats": {
+    "dur": 12.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.8
+      ],
+      [
+        "b",
+        5.8,
+        12.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      11.6
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.8,
+      "outro": 9.85
+    }
+  },
+  "sent_at": "2026-12-12T20:10:09+02:00"
+}
