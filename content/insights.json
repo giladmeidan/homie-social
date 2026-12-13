@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T03:42:38.400Z",
+  "generated_at": "2026-12-13T02:17:19.498Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
       "typical_day1": 43,
-      "median_watch_s": 3.8
+      "median_watch_s": 3.9
     },
     "tiktok": {
       "followers": 12,
@@ -28,7 +28,7 @@
     },
     {
       "format": "Pick one",
-      "made": 12,
+      "made": 13,
       "published": 11,
       "rejected": 1,
       "ig_vs_typical": 3.09,
@@ -114,7 +114,7 @@
       "format": "Roommate moment",
       "made": 9,
       "published": 7,
-      "rejected": 1,
+      "rejected": 2,
       "ig_vs_typical": 0.84,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.2,
@@ -124,13 +124,13 @@
     },
     {
       "format": "Feature / promo",
-      "made": 9,
-      "published": 7,
+      "made": 10,
+      "published": 8,
       "rejected": 1,
       "ig_vs_typical": 0.72,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 2.8,
-      "ig_skip_rate": 0.7,
+      "ig_avg_watch_s": 3.2,
+      "ig_skip_rate": 0.69,
       "under_typical_in_a_row": 2,
       "flag": null
     },
@@ -196,6 +196,13 @@
     }
   ],
   "rejections": [
+    {
+      "title": "ריל H68 · Roommate moment · חמישה מפתחות",
+      "format": "Roommate moment",
+      "reason": "target",
+      "note": null,
+      "created": "2026-12-11T11:09:05.262Z"
+    },
     {
       "title": "ריל H65 · Experiment · הצב והקיר הדק",
       "format": "Experiment",
@@ -297,21 +304,51 @@
   ],
   "reels": [
     {
-      "title": "ריל H69 · Feature / promo · כל סיור, עוד ספונג׳ה",
-      "format": "Feature / promo",
+      "title": "ריל H71 · Pick one · מקלחת אחת, כמה שותפים",
+      "format": "Pick one",
       "status": "pending_approval",
-      "created": "2026-12-11T18:17:18.971Z",
+      "created": "2026-12-12T18:10:03.861Z",
       "reject_reason": null,
       "reject_note": null,
       "instagram": null,
       "tiktok": null
     },
     {
+      "title": "ריל H70 · Feature / promo · כיסא פנוי ליד השולחן",
+      "format": "Feature / promo",
+      "status": "pending_approval",
+      "created": "2026-12-12T11:11:21.531Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
+      "title": "ריל H69 · Feature / promo · כל סיור, עוד ספונג׳ה",
+      "format": "Feature / promo",
+      "status": "published",
+      "created": "2026-12-11T18:17:18.971Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": {
+        "day1": 134,
+        "vs_typical": null,
+        "views": 134,
+        "reach": 108,
+        "avg_watch_s": 5.6,
+        "skip_rate": 0.54,
+        "shares_per_1000": 0,
+        "saves_per_1000": 0,
+        "comments_per_1000": 0
+      },
+      "tiktok": null
+    },
+    {
       "title": "ריל H68 · Roommate moment · חמישה מפתחות",
       "format": "Roommate moment",
-      "status": "pending_approval",
+      "status": "rejected",
       "created": "2026-12-11T11:09:05.262Z",
-      "reject_reason": null,
+      "reject_reason": "target",
       "reject_note": null,
       "instagram": null,
       "tiktok": null
@@ -456,8 +493,8 @@
       "instagram": {
         "day1": 132,
         "vs_typical": 3.07,
-        "views": 132,
-        "reach": 102,
+        "views": 133,
+        "reach": 103,
         "avg_watch_s": 6.3,
         "skip_rate": 0.49,
         "shares_per_1000": 0,
@@ -526,10 +563,10 @@
       "instagram": {
         "day1": 31,
         "vs_typical": 0.72,
-        "views": 31,
-        "reach": 26,
-        "avg_watch_s": 2.6,
-        "skip_rate": 0.7,
+        "views": 33,
+        "reach": 27,
+        "avg_watch_s": 3,
+        "skip_rate": 0.68,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
         "comments_per_1000": 0
@@ -566,9 +603,9 @@
       "instagram": {
         "day1": 36,
         "vs_typical": 0.84,
-        "views": 37,
-        "reach": 29,
-        "avg_watch_s": 2.7,
+        "views": 39,
+        "reach": 30,
+        "avg_watch_s": 2.9,
         "skip_rate": 0.9,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
@@ -1571,7 +1608,7 @@
       "tiktok": {
         "day1": 262,
         "vs_typical": 1.39,
-        "views": 292,
+        "views": 293,
         "shares": 0,
         "comments": 0
       }
