@@ -1,0 +1,33 @@
+{
+  "reel": 1072,
+  "name": "reel-h072-feature-room-or-sink",
+  "batch": "h072",
+  "format": "feature",
+  "slot": "2026-12-13 13",
+  "queued_as": "56ee944c5e46",
+  "length": 13.5,
+  "warnings": [],
+  "beats": {
+    "dur": 13.5,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.0
+      ],
+      [
+        "b",
+        6.0,
+        13.5
+      ]
+    ],
+    "endcard": 12.1,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.0,
+      "outro": 12.1
+    }
+  },
+  "sent_at": "2026-12-13T13:11:30+02:00"
+}
