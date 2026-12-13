@@ -1,0 +1,35 @@
+{
+  "reel": 1073,
+  "name": "reel-h073-smart-mi-sheyotzim",
+  "batch": "h073",
+  "format": "smart",
+  "slot": "2026-12-13 20",
+  "queued_as": "93d423f852ac",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.0
+      ],
+      [
+        "b",
+        6.0,
+        13.8
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      13.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.0,
+      "outro": 12.0
+    }
+  },
+  "sent_at": "2026-12-13T20:10:02+02:00"
+}
