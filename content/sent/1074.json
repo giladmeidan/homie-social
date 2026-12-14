@@ -1,0 +1,35 @@
+{
+  "reel": 1074,
+  "name": "reel-h074-pick-stuck-shutter",
+  "batch": "h074",
+  "format": "pick",
+  "slot": "2026-12-14 13",
+  "queued_as": "c97deaa6c7d1",
+  "length": 13.9,
+  "warnings": [],
+  "beats": {
+    "dur": 13.9,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.6
+      ],
+      [
+        "b",
+        4.6,
+        13.9
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      13.1
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.6,
+      "outro": 11.0
+    }
+  },
+  "sent_at": "2026-12-14T13:10:13+02:00"
+}
