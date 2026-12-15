@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:10:57.546Z",
+  "generated_at": "2026-12-15T07:55:58.169Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
@@ -28,7 +28,7 @@
     },
     {
       "format": "Pick one",
-      "made": 13,
+      "made": 14,
       "published": 11,
       "rejected": 1,
       "ig_vs_typical": 3.02,
@@ -112,7 +112,7 @@
     },
     {
       "format": "Roommate moment",
-      "made": 9,
+      "made": 10,
       "published": 7,
       "rejected": 2,
       "ig_vs_typical": 0.82,
@@ -304,6 +304,26 @@
   ],
   "reels": [
     {
+      "title": "ריל H75 · Roommate moment · הסיר של כולם",
+      "format": "Roommate moment",
+      "status": "pending_approval",
+      "created": "2026-12-14T18:07:57.374Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
+      "title": "ריל H74 · Pick one · התריס נתקע",
+      "format": "Pick one",
+      "status": "pending_approval",
+      "created": "2026-12-14T11:10:09.355Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
       "title": "ריל H73 · Renting smart story · שאלו את מי שיוצאים",
       "format": "Renting smart story",
       "status": "pending_approval",
@@ -453,8 +473,8 @@
       "instagram": {
         "day1": 142,
         "vs_typical": 3.23,
-        "views": 142,
-        "reach": 106,
+        "views": 146,
+        "reach": 107,
         "avg_watch_s": 5.2,
         "skip_rate": 0.65,
         "shares_per_1000": 0,
@@ -473,8 +493,8 @@
       "instagram": {
         "day1": 107,
         "vs_typical": 2.43,
-        "views": 108,
-        "reach": 88,
+        "views": 109,
+        "reach": 89,
         "avg_watch_s": 4,
         "skip_rate": 0.69,
         "shares_per_1000": 0,
@@ -643,8 +663,8 @@
       "instagram": {
         "day1": 124,
         "vs_typical": 2.82,
-        "views": 125,
-        "reach": 111,
+        "views": 126,
+        "reach": 112,
         "avg_watch_s": 3.4,
         "skip_rate": 0.68,
         "shares_per_1000": 0,
