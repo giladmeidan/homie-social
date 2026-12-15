@@ -1,0 +1,35 @@
+{
+  "reel": 1076,
+  "name": "reel-h076-pain-missed-calls",
+  "batch": "h076",
+  "format": "pain",
+  "slot": "2026-12-15 13",
+  "queued_as": "cb5b96caee2d",
+  "length": 11.4,
+  "warnings": [],
+  "beats": {
+    "dur": 11.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.4
+      ],
+      [
+        "b",
+        6.4,
+        11.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.6
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.4,
+      "outro": 10.6
+    }
+  },
+  "sent_at": "2026-12-15T13:08:59+02:00"
+}
