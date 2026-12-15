@@ -1,0 +1,37 @@
+{
+  "reel": 1077,
+  "name": "reel-h077-roommate-the-charger",
+  "batch": "h077",
+  "format": "roommate",
+  "slot": "2026-12-15 20",
+  "queued_as": "45e6318660a0",
+  "length": 10.4,
+  "warnings": [
+    "loudness -21.8 dB mean (target -21..-17)"
+  ],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.5
+      ],
+      [
+        "b",
+        4.5,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.35,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-15T20:09:09+02:00"
+}
