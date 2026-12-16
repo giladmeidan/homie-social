@@ -1,0 +1,35 @@
+{
+  "reel": 1079,
+  "name": "reel-h079-experiment-tally-short",
+  "batch": "h079",
+  "format": "experiment",
+  "slot": "2026-12-16 20",
+  "queued_as": "e46726eeeac1",
+  "length": 7.7,
+  "warnings": [],
+  "beats": {
+    "dur": 7.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        3.9
+      ],
+      [
+        "b",
+        3.9,
+        7.7
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      6.9
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 3.9,
+      "outro": 5.5
+    }
+  },
+  "sent_at": "2026-12-16T20:08:18+02:00"
+}
