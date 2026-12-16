@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:55:58.169Z",
+  "generated_at": "2026-12-16T04:51:20.040Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
@@ -112,7 +112,7 @@
     },
     {
       "format": "Roommate moment",
-      "made": 10,
+      "made": 11,
       "published": 7,
       "rejected": 2,
       "ig_vs_typical": 0.82,
@@ -136,7 +136,7 @@
     },
     {
       "format": "Pain point",
-      "made": 7,
+      "made": 8,
       "published": 6,
       "rejected": 1,
       "ig_vs_typical": 0.69,
@@ -303,6 +303,26 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H77 · Roommate moment · מי לקח את המטען",
+      "format": "Roommate moment",
+      "status": "pending_approval",
+      "created": "2026-12-15T18:09:03.449Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
+      "title": "ריל H76 · Pain point · 9 שיחות שלא נענו",
+      "format": "Pain point",
+      "status": "pending_approval",
+      "created": "2026-12-15T11:08:54.658Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H75 · Roommate moment · הסיר של כולם",
       "format": "Roommate moment",
