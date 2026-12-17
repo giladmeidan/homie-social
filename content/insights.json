@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T16:54:34.322Z",
+  "generated_at": "2026-12-17T21:29:06.909Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
       "typical_day1": 44,
-      "median_watch_s": 3.9
+      "median_watch_s": 3.7
     },
     "tiktok": {
       "followers": 12,
@@ -28,7 +28,7 @@
     },
     {
       "format": "Pick one",
-      "made": 15,
+      "made": 16,
       "published": 11,
       "rejected": 1,
       "ig_vs_typical": 3.02,
@@ -304,6 +304,16 @@
   ],
   "reels": [
     {
+      "title": "ריל H81 · Pick one · סדרה ב-01:00",
+      "format": "Pick one",
+      "status": "pending_approval",
+      "created": "2026-12-17T18:10:33.552Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
       "title": "ריל H80 · Pain point · יעל דירה 2",
       "format": "Pain point",
       "status": "pending_approval",
@@ -453,8 +463,8 @@
       "instagram": {
         "day1": 148,
         "vs_typical": 3.36,
-        "views": 150,
-        "reach": 120,
+        "views": 152,
+        "reach": 121,
         "avg_watch_s": 5.9,
         "skip_rate": 0.58,
         "shares_per_1000": 0,
