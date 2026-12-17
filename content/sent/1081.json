@@ -1,0 +1,35 @@
+{
+  "reel": 1081,
+  "name": "reel-h081-pick-series-through-the-wall",
+  "batch": "h081",
+  "format": "pick",
+  "slot": "2026-12-17 20",
+  "queued_as": "9aacce84cbe0",
+  "length": 13.7,
+  "warnings": [],
+  "beats": {
+    "dur": 13.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.5
+      ],
+      [
+        "b",
+        4.5,
+        13.7
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.9
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.5,
+      "outro": 10.8
+    }
+  },
+  "sent_at": "2026-12-17T20:10:39+02:00"
+}
