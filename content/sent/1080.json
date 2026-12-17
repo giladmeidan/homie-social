@@ -1,0 +1,35 @@
+{
+  "reel": 1080,
+  "name": "reel-h080-pain-yael-dira-2",
+  "batch": "h080",
+  "format": "pain",
+  "slot": "2026-12-17 13",
+  "queued_as": "825ea00d8bab",
+  "length": 11.9,
+  "warnings": [],
+  "beats": {
+    "dur": 11.9,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.4
+      ],
+      [
+        "b",
+        6.4,
+        11.9
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      11.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.4,
+      "outro": 11.0
+    }
+  },
+  "sent_at": "2026-12-17T13:08:55+02:00"
+}
