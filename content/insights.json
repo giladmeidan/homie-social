@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:01:44.822Z",
+  "generated_at": "2026-12-17T16:54:34.322Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
@@ -136,7 +136,7 @@
     },
     {
       "format": "Pain point",
-      "made": 8,
+      "made": 9,
       "published": 6,
       "rejected": 1,
       "ig_vs_typical": 0.69,
@@ -303,6 +303,16 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H80 · Pain point · יעל דירה 2",
+      "format": "Pain point",
+      "status": "pending_approval",
+      "created": "2026-12-17T11:08:49.084Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H79 · Experiment · לוח המזגן, גרסה קצרה",
       "format": "Experiment",
