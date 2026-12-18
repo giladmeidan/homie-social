@@ -1,0 +1,35 @@
+{
+  "reel": 1082,
+  "name": "reel-h082-roommate-trash-tower",
+  "batch": "h082",
+  "format": "roommate",
+  "slot": "2026-12-18 13",
+  "queued_as": "e8b320b1b29d",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.0
+      ],
+      [
+        "b",
+        5.0,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.32,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-18T13:10:30+02:00"
+}
