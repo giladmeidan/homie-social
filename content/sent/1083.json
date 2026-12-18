@@ -1,0 +1,33 @@
+{
+  "reel": 1083,
+  "name": "reel-h083-feature-two-rooms",
+  "batch": "h083",
+  "format": "feature",
+  "slot": "2026-12-18 20",
+  "queued_as": "017bb48ae11a",
+  "length": 13.7,
+  "warnings": [],
+  "beats": {
+    "dur": 13.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.6
+      ],
+      [
+        "b",
+        5.6,
+        13.7
+      ]
+    ],
+    "endcard": 12.3,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.6,
+      "outro": 12.3
+    }
+  },
+  "sent_at": "2026-12-18T20:10:34+02:00"
+}
