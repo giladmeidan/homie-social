@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:29:06.909Z",
+  "generated_at": "2026-12-18T16:29:00.445Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
@@ -112,7 +112,7 @@
     },
     {
       "format": "Roommate moment",
-      "made": 11,
+      "made": 12,
       "published": 7,
       "rejected": 2,
       "ig_vs_typical": 0.82,
@@ -304,6 +304,16 @@
   ],
   "reels": [
     {
+      "title": "ריל H82 · Roommate moment · מי מוריד את הזבל",
+      "format": "Roommate moment",
+      "status": "pending_approval",
+      "created": "2026-12-18T11:10:25.210Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
       "title": "ריל H81 · Pick one · סדרה ב-01:00",
       "format": "Pick one",
       "status": "pending_approval",
@@ -433,9 +443,9 @@
       "instagram": {
         "day1": 134,
         "vs_typical": 3.05,
-        "views": 134,
+        "views": 135,
         "reach": 108,
-        "avg_watch_s": 5.6,
+        "avg_watch_s": 5.5,
         "skip_rate": 0.54,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
