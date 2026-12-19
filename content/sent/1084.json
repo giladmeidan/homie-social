@@ -1,0 +1,33 @@
+{
+  "reel": 1084,
+  "name": "reel-h084-feature-kol-haaretz",
+  "batch": "h084",
+  "format": "feature",
+  "slot": "2026-12-19 13",
+  "queued_as": "9a0a70574685",
+  "length": 14.0,
+  "warnings": [],
+  "beats": {
+    "dur": 14.0,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.8
+      ],
+      [
+        "b",
+        5.8,
+        14.0
+      ]
+    ],
+    "endcard": 12.6,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.8,
+      "outro": 12.6
+    }
+  },
+  "sent_at": "2026-12-19T13:10:41+02:00"
+}
