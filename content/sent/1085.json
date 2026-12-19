@@ -1,0 +1,35 @@
+{
+  "reel": 1085,
+  "name": "reel-h085-pick-living-room-room",
+  "batch": "h085",
+  "format": "pick",
+  "slot": "2026-12-19 20",
+  "queued_as": "9de9e0cac89e",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.8
+      ],
+      [
+        "b",
+        4.8,
+        13.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.8,
+      "outro": 10.85
+    }
+  },
+  "sent_at": "2026-12-19T20:11:04+02:00"
+}
