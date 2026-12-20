@@ -1,0 +1,33 @@
+{
+  "reel": 1086,
+  "name": "reel-h086-feature-tour-after-work",
+  "batch": "h086",
+  "format": "feature",
+  "slot": "2026-12-20 13",
+  "queued_as": "456541dd0be2",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.0
+      ],
+      [
+        "b",
+        6.0,
+        13.8
+      ]
+    ],
+    "endcard": 12.4,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.0,
+      "outro": 12.4
+    }
+  },
+  "sent_at": "2026-12-20T13:10:01+02:00"
+}
