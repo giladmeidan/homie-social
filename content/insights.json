@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T15:48:45.454Z",
+  "generated_at": "2026-12-20T20:43:16.590Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
-      "typical_day1": 60,
-      "median_watch_s": 3.6
+      "typical_day1": 62,
+      "median_watch_s": 3.5
     },
     "tiktok": {
       "followers": 12,
-      "typical_day1": 188.5
+      "typical_day1": 209
     }
   },
   "formats": [
@@ -19,8 +19,8 @@
       "made": 8,
       "published": 2,
       "rejected": 6,
-      "ig_vs_typical": 2.49,
-      "tiktok_vs_typical": 0.72,
+      "ig_vs_typical": 2.41,
+      "tiktok_vs_typical": 0.65,
       "ig_avg_watch_s": 5.8,
       "ig_skip_rate": 0.74,
       "under_typical_in_a_row": 0,
@@ -31,7 +31,7 @@
       "made": 1,
       "published": 1,
       "rejected": 0,
-      "ig_vs_typical": 2.3,
+      "ig_vs_typical": 2.23,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 5.6,
       "ig_skip_rate": 0.61,
@@ -43,7 +43,7 @@
       "made": 17,
       "published": 11,
       "rejected": 1,
-      "ig_vs_typical": 2.22,
+      "ig_vs_typical": 2.15,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 4.9,
       "ig_skip_rate": 0.67,
@@ -55,7 +55,7 @@
       "made": 1,
       "published": 1,
       "rejected": 0,
-      "ig_vs_typical": 2.08,
+      "ig_vs_typical": 2.02,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.4,
       "ig_skip_rate": 0.87,
@@ -67,7 +67,7 @@
       "made": 1,
       "published": 1,
       "rejected": 0,
-      "ig_vs_typical": 1.92,
+      "ig_vs_typical": 1.85,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 1.9,
       "ig_skip_rate": 0.9,
@@ -75,23 +75,11 @@
       "flag": null
     },
     {
-      "format": "חיים עם שותפים",
-      "made": 1,
-      "published": 1,
-      "rejected": 0,
-      "ig_vs_typical": 1.35,
-      "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 4,
-      "ig_skip_rate": 0.8,
-      "under_typical_in_a_row": 0,
-      "flag": null
-    },
-    {
       "format": "Renting smart story",
-      "made": 4,
+      "made": 5,
       "published": 2,
       "rejected": 1,
-      "ig_vs_typical": 1.27,
+      "ig_vs_typical": 1.22,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.9,
       "ig_skip_rate": 0.7,
@@ -99,15 +87,15 @@
       "flag": null
     },
     {
-      "format": "בעלי דירות",
+      "format": "שכירות חכמה",
       "made": 1,
       "published": 1,
       "rejected": 0,
-      "ig_vs_typical": 1.22,
-      "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 2.2,
+      "ig_vs_typical": 0.97,
+      "tiktok_vs_typical": 0.83,
+      "ig_avg_watch_s": 3.8,
       "ig_skip_rate": 0.87,
-      "under_typical_in_a_row": 0,
+      "under_typical_in_a_row": 1,
       "flag": null
     },
     {
@@ -115,22 +103,10 @@
       "made": 12,
       "published": 7,
       "rejected": 2,
-      "ig_vs_typical": 0.6,
+      "ig_vs_typical": 0.58,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.2,
       "ig_skip_rate": 0.65,
-      "under_typical_in_a_row": 0,
-      "flag": null
-    },
-    {
-      "format": "שכירות חכמה",
-      "made": 2,
-      "published": 2,
-      "rejected": 0,
-      "ig_vs_typical": 0.59,
-      "tiktok_vs_typical": 0.92,
-      "ig_avg_watch_s": 6.3,
-      "ig_skip_rate": 0.63,
       "under_typical_in_a_row": 0,
       "flag": null
     },
@@ -139,7 +115,7 @@
       "made": 14,
       "published": 8,
       "rejected": 1,
-      "ig_vs_typical": 0.56,
+      "ig_vs_typical": 0.54,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.2,
       "ig_skip_rate": 0.69,
@@ -151,7 +127,7 @@
       "made": 9,
       "published": 6,
       "rejected": 1,
-      "ig_vs_typical": 0.51,
+      "ig_vs_typical": 0.49,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 4.3,
       "ig_skip_rate": 0.64,
@@ -159,23 +135,11 @@
       "flag": null
     },
     {
-      "format": "שוכרים חכם",
-      "made": 1,
-      "published": 1,
-      "rejected": 0,
-      "ig_vs_typical": 0.5,
-      "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 6.2,
-      "ig_skip_rate": 0.65,
-      "under_typical_in_a_row": 1,
-      "flag": null
-    },
-    {
       "format": "Experiment",
       "made": 4,
       "published": 2,
       "rejected": 1,
-      "ig_vs_typical": 0.32,
+      "ig_vs_typical": 0.31,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.4,
       "ig_skip_rate": 0.69,
@@ -187,7 +151,7 @@
       "made": 1,
       "published": 1,
       "rejected": 0,
-      "ig_vs_typical": 0.3,
+      "ig_vs_typical": 0.29,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 2.3,
       "ig_skip_rate": 1,
@@ -289,6 +253,16 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H87 · Renting smart story · הביקור השני",
+      "format": "Renting smart story",
+      "status": "pending_approval",
+      "created": "2026-12-20T18:10:35.700Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H86 · Feature / promo · סיור רק ב-14:00",
       "format": "Feature / promo",
@@ -468,7 +442,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 134,
-        "vs_typical": 2.23,
+        "vs_typical": 2.16,
         "views": 135,
         "reach": 108,
         "avg_watch_s": 5.5,
@@ -498,7 +472,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 148,
-        "vs_typical": 2.47,
+        "vs_typical": 2.39,
         "views": 152,
         "reach": 121,
         "avg_watch_s": 5.9,
@@ -518,7 +492,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 125,
-        "vs_typical": 2.08,
+        "vs_typical": 2.02,
         "views": 126,
         "reach": 101,
         "avg_watch_s": 4.6,
@@ -548,7 +522,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 25,
-        "vs_typical": 0.42,
+        "vs_typical": 0.4,
         "views": 28,
         "reach": 25,
         "avg_watch_s": 1.8,
@@ -568,7 +542,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 142,
-        "vs_typical": 2.37,
+        "vs_typical": 2.29,
         "views": 146,
         "reach": 107,
         "avg_watch_s": 5.2,
@@ -588,7 +562,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 107,
-        "vs_typical": 1.78,
+        "vs_typical": 1.73,
         "views": 109,
         "reach": 89,
         "avg_watch_s": 4,
@@ -608,7 +582,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 35,
-        "vs_typical": 0.58,
+        "vs_typical": 0.56,
         "views": 36,
         "reach": 28,
         "avg_watch_s": 3,
@@ -628,7 +602,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 132,
-        "vs_typical": 2.2,
+        "vs_typical": 2.13,
         "views": 133,
         "reach": 103,
         "avg_watch_s": 6.3,
@@ -658,7 +632,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 20,
-        "vs_typical": 0.33,
+        "vs_typical": 0.32,
         "views": 21,
         "reach": 15,
         "avg_watch_s": 1.4,
@@ -678,7 +652,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 134,
-        "vs_typical": 2.23,
+        "vs_typical": 2.16,
         "views": 137,
         "reach": 110,
         "avg_watch_s": 5.3,
@@ -698,7 +672,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 31,
-        "vs_typical": 0.52,
+        "vs_typical": 0.5,
         "views": 33,
         "reach": 27,
         "avg_watch_s": 3,
@@ -718,7 +692,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 66,
-        "vs_typical": 1.1,
+        "vs_typical": 1.06,
         "views": 67,
         "reach": 56,
         "avg_watch_s": 3.4,
@@ -738,7 +712,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 36,
-        "vs_typical": 0.6,
+        "vs_typical": 0.58,
         "views": 39,
         "reach": 30,
         "avg_watch_s": 2.9,
@@ -758,7 +732,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 124,
-        "vs_typical": 2.07,
+        "vs_typical": 2,
         "views": 126,
         "reach": 112,
         "avg_watch_s": 3.4,
@@ -778,7 +752,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 38,
-        "vs_typical": 0.63,
+        "vs_typical": 0.61,
         "views": 41,
         "reach": 30,
         "avg_watch_s": 4.9,
@@ -798,7 +772,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 18,
-        "vs_typical": 0.3,
+        "vs_typical": 0.29,
         "views": 19,
         "reach": 16,
         "avg_watch_s": 3.9,
@@ -818,7 +792,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 66,
-        "vs_typical": 1.1,
+        "vs_typical": 1.06,
         "views": 66,
         "reach": 51,
         "avg_watch_s": 4.6,
@@ -838,7 +812,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 27,
-        "vs_typical": 0.45,
+        "vs_typical": 0.44,
         "views": 28,
         "reach": 20,
         "avg_watch_s": 3.2,
@@ -878,7 +852,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 44,
-        "vs_typical": 0.73,
+        "vs_typical": 0.71,
         "views": 46,
         "reach": 41,
         "avg_watch_s": 2.9,
@@ -898,7 +872,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 133,
-        "vs_typical": 2.22,
+        "vs_typical": 2.15,
         "views": 133,
         "reach": 105,
         "avg_watch_s": 4.7,
@@ -918,7 +892,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 140,
-        "vs_typical": 2.33,
+        "vs_typical": 2.26,
         "views": 140,
         "reach": 112,
         "avg_watch_s": 4.5,
@@ -938,7 +912,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 18,
-        "vs_typical": 0.3,
+        "vs_typical": 0.29,
         "views": 18,
         "reach": 13,
         "avg_watch_s": 1.6,
@@ -958,7 +932,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 138,
-        "vs_typical": 2.3,
+        "vs_typical": 2.23,
         "views": 138,
         "reach": 108,
         "avg_watch_s": 5.3,
@@ -978,7 +952,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 12,
-        "vs_typical": 0.2,
+        "vs_typical": 0.19,
         "views": 12,
         "reach": 10,
         "avg_watch_s": 3.6,
@@ -998,7 +972,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 116,
-        "vs_typical": 1.93,
+        "vs_typical": 1.87,
         "views": 116,
         "reach": 103,
         "avg_watch_s": 3.3,
@@ -1018,7 +992,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 152,
-        "vs_typical": 2.53,
+        "vs_typical": 2.45,
         "views": 152,
         "reach": 112,
         "avg_watch_s": 4.4,
@@ -1038,7 +1012,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 20,
-        "vs_typical": 0.33,
+        "vs_typical": 0.32,
         "views": 24,
         "reach": 19,
         "avg_watch_s": 3.2,
@@ -1078,7 +1052,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 20,
-        "vs_typical": 0.33,
+        "vs_typical": 0.32,
         "views": 20,
         "reach": 17,
         "avg_watch_s": 2.8,
@@ -1098,7 +1072,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 156,
-        "vs_typical": 2.6,
+        "vs_typical": 2.52,
         "views": 156,
         "reach": 114,
         "avg_watch_s": 6.4,
@@ -1138,7 +1112,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 23,
-        "vs_typical": 0.38,
+        "vs_typical": 0.37,
         "views": 23,
         "reach": 18,
         "avg_watch_s": 2.5,
@@ -1168,7 +1142,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 18,
-        "vs_typical": 0.3,
+        "vs_typical": 0.29,
         "views": 19,
         "reach": 16,
         "avg_watch_s": 3.2,
@@ -1188,7 +1162,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 135,
-        "vs_typical": 2.25,
+        "vs_typical": 2.18,
         "views": 139,
         "reach": 109,
         "avg_watch_s": 4.9,
@@ -1208,7 +1182,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 12,
-        "vs_typical": 0.2,
+        "vs_typical": 0.19,
         "views": 15,
         "reach": 12,
         "avg_watch_s": 3.2,
@@ -1228,7 +1202,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 36,
-        "vs_typical": 0.6,
+        "vs_typical": 0.58,
         "views": 37,
         "reach": 29,
         "avg_watch_s": 2.8,
@@ -1258,7 +1232,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 138,
-        "vs_typical": 2.3,
+        "vs_typical": 2.23,
         "views": 138,
         "reach": 109,
         "avg_watch_s": 5.6,
@@ -1278,7 +1252,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 169,
-        "vs_typical": 2.82,
+        "vs_typical": 2.73,
         "views": 176,
         "reach": 123,
         "avg_watch_s": 7.1,
@@ -1348,7 +1322,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 115,
-        "vs_typical": 1.92,
+        "vs_typical": 1.85,
         "views": 120,
         "reach": 105,
         "avg_watch_s": 1.9,
@@ -1378,7 +1352,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 18,
-        "vs_typical": 0.3,
+        "vs_typical": 0.29,
         "views": 18,
         "reach": 13,
         "avg_watch_s": 2.3,
@@ -1398,7 +1372,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 92,
-        "vs_typical": 1.53,
+        "vs_typical": 1.48,
         "views": 92,
         "reach": 81,
         "avg_watch_s": 5.2,
@@ -1409,7 +1383,7 @@
       },
       "tiktok": {
         "day1": 125,
-        "vs_typical": 0.66,
+        "vs_typical": 0.6,
         "views": 171,
         "shares": 0,
         "comments": 0
@@ -1424,7 +1398,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 48,
-        "vs_typical": 0.8,
+        "vs_typical": 0.77,
         "views": 48,
         "reach": 44,
         "avg_watch_s": 2.3,
@@ -1444,7 +1418,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 42,
-        "vs_typical": 0.7,
+        "vs_typical": 0.68,
         "views": 42,
         "reach": 34,
         "avg_watch_s": 3,
@@ -1464,7 +1438,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 24,
-        "vs_typical": 0.4,
+        "vs_typical": 0.39,
         "views": 24,
         "reach": 18,
         "avg_watch_s": 4.2,
@@ -1484,7 +1458,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 64,
-        "vs_typical": 1.07,
+        "vs_typical": 1.03,
         "views": 65,
         "reach": 56,
         "avg_watch_s": 1.9,
@@ -1504,7 +1478,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 125,
-        "vs_typical": 2.08,
+        "vs_typical": 2.02,
         "views": 127,
         "reach": 103,
         "avg_watch_s": 3.4,
@@ -1524,7 +1498,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 60,
-        "vs_typical": 1,
+        "vs_typical": 0.97,
         "views": 60,
         "reach": 55,
         "avg_watch_s": 3.8,
@@ -1535,7 +1509,7 @@
       },
       "tiktok": {
         "day1": 174,
-        "vs_typical": 0.92,
+        "vs_typical": 0.83,
         "views": 245,
         "shares": 0,
         "comments": 0
@@ -1550,7 +1524,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 129,
-        "vs_typical": 2.15,
+        "vs_typical": 2.08,
         "views": 131,
         "reach": 114,
         "avg_watch_s": 4.4,
@@ -1561,91 +1535,11 @@
       },
       "tiktok": {
         "day1": 135,
-        "vs_typical": 0.72,
+        "vs_typical": 0.65,
         "views": 172,
         "shares": 0,
         "comments": 0
       }
-    },
-    {
-      "title": "ריל H14 · שוכרים חכם · מצלמים ביום הכניסה",
-      "format": "שוכרים חכם",
-      "status": "published",
-      "created": "2026-11-20T19:11:01.721Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 30,
-        "vs_typical": 0.5,
-        "views": 33,
-        "reach": 21,
-        "avg_watch_s": 6.2,
-        "skip_rate": 0.65,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H13 · חיים עם שותפים · סוגי שותפים לפי המדף במקרר",
-      "format": "חיים עם שותפים",
-      "status": "published",
-      "created": "2026-11-20T18:10:35.341Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 81,
-        "vs_typical": 1.35,
-        "views": 87,
-        "reach": 69,
-        "avg_watch_s": 4,
-        "skip_rate": 0.8,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H12 · בעלי דירות · רגע לפני שעונים",
-      "format": "בעלי דירות",
-      "status": "published",
-      "created": "2026-11-20T17:10:58.479Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 73,
-        "vs_typical": 1.22,
-        "views": 74,
-        "reach": 64,
-        "avg_watch_s": 2.2,
-        "skip_rate": 0.87,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H11 · שכירות חכמה · מודעה מזויפת: שלושה סימנים",
-      "format": "שכירות חכמה",
-      "status": "published",
-      "created": "2026-11-20T16:12:08.301Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 10,
-        "vs_typical": 0.17,
-        "views": 12,
-        "reach": 6,
-        "avg_watch_s": 8.7,
-        "skip_rate": 0.38,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
     }
   ]
 }
