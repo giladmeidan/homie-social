@@ -1,0 +1,35 @@
+{
+  "reel": 1087,
+  "name": "reel-h087-smart-second-visit",
+  "batch": "h087",
+  "format": "smart",
+  "slot": "2026-12-20 20",
+  "queued_as": "5ac22f56134e",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.8
+      ],
+      [
+        "b",
+        5.8,
+        13.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.8,
+      "outro": 11.4
+    }
+  },
+  "sent_at": "2026-12-20T20:10:41+02:00"
+}
