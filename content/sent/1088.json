@@ -1,0 +1,35 @@
+{
+  "reel": 1088,
+  "name": "reel-h088-pick-weekend-guests",
+  "batch": "h088",
+  "format": "pick",
+  "slot": "2026-12-21 13",
+  "queued_as": "1af85454329b",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.5
+      ],
+      [
+        "b",
+        4.5,
+        13.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.5,
+      "outro": 10.75
+    }
+  },
+  "sent_at": "2026-12-21T13:09:05+02:00"
+}
