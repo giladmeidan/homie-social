@@ -1,0 +1,35 @@
+{
+  "reel": 1091,
+  "name": "reel-h091-roommate-sweater",
+  "batch": "h091",
+  "format": "roommate",
+  "slot": "2026-12-22 20",
+  "queued_as": "aa5951cccf38",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.4
+      ],
+      [
+        "b",
+        4.4,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 3.3,
+      "outro": 9.4
+    }
+  },
+  "sent_at": "2026-12-22T20:09:41+02:00"
+}
