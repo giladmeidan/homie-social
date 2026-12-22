@@ -1,0 +1,35 @@
+{
+  "reel": 1090,
+  "name": "reel-h090-pain-third-viewing",
+  "batch": "h090",
+  "format": "pain",
+  "slot": "2026-12-22 13",
+  "queued_as": "59d36c2dca5d",
+  "length": 11.2,
+  "warnings": [],
+  "beats": {
+    "dur": 11.2,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.3
+      ],
+      [
+        "b",
+        6.3,
+        11.2
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.4
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.3,
+      "outro": 10.4
+    }
+  },
+  "sent_at": "2026-12-22T13:10:29+02:00"
+}
