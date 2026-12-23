@@ -1,0 +1,35 @@
+{
+  "reel": 1092,
+  "name": "reel-h092-pick-partner-pays",
+  "batch": "h092",
+  "format": "pick",
+  "slot": "2026-12-23 13",
+  "queued_as": "accdc2b62bde",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.5
+      ],
+      [
+        "b",
+        4.5,
+        13.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.5,
+      "outro": 10.75
+    }
+  },
+  "sent_at": "2026-12-23T13:08:52+02:00"
+}
