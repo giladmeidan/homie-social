@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:40:40.250Z",
+  "generated_at": "2026-12-23T17:32:42.741Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
@@ -15,32 +15,32 @@
   },
   "formats": [
     {
-      "format": "Pick one",
-      "made": 18,
-      "published": 11,
+      "format": "Renting smart story",
+      "made": 4,
+      "published": 1,
       "rejected": 1,
-      "ig_vs_typical": 3.02,
+      "ig_vs_typical": 3.18,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 4.9,
-      "ig_skip_rate": 0.67,
+      "ig_avg_watch_s": 4.5,
+      "ig_skip_rate": 0.64,
       "under_typical_in_a_row": 0,
       "flag": null
     },
     {
-      "format": "Renting smart story",
-      "made": 5,
-      "published": 2,
+      "format": "Pick one",
+      "made": 18,
+      "published": 10,
       "rejected": 1,
-      "ig_vs_typical": 1.73,
+      "ig_vs_typical": 3.01,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 3.9,
-      "ig_skip_rate": 0.7,
+      "ig_avg_watch_s": 5,
+      "ig_skip_rate": 0.68,
       "under_typical_in_a_row": 0,
       "flag": null
     },
     {
       "format": "Roommate moment",
-      "made": 13,
+      "made": 14,
       "published": 7,
       "rejected": 2,
       "ig_vs_typical": 0.82,
@@ -132,6 +132,26 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H92 · Pick one · ישנים פה כל לילה. משלמים?",
+      "format": "Pick one",
+      "status": "pending_approval",
+      "created": "2026-12-23T11:08:47.064Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
+      "title": "ריל H91 · Roommate moment · הסוודר שלכם, לא עליכם",
+      "format": "Roommate moment",
+      "status": "pending_approval",
+      "created": "2026-12-22T18:09:37.407Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H90 · Pain point · סיור שלישי, שוב לא מתאים",
       "format": "Pain point",
@@ -1056,46 +1076,6 @@
         "reach": 16,
         "avg_watch_s": 3.2,
         "skip_rate": 0.59,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H30 · Pick one · איזה קיר אתם לוקחים",
-      "format": "Pick one",
-      "status": "published",
-      "created": "2026-11-23T11:16:57.877Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 135,
-        "vs_typical": 3.07,
-        "views": 139,
-        "reach": 109,
-        "avg_watch_s": 4.9,
-        "skip_rate": 0.64,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H29 · Renting smart story · לפני ששולחים כסף",
-      "format": "Renting smart story",
-      "status": "published",
-      "created": "2026-11-22T18:12:59.638Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 12,
-        "vs_typical": 0.27,
-        "views": 15,
-        "reach": 12,
-        "avg_watch_s": 3.2,
-        "skip_rate": 0.75,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
         "comments_per_1000": 0
