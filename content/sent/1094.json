@@ -1,0 +1,40 @@
+{
+  "reel": 1094,
+  "name": "reel-h094-pain-nedaber-basiyur",
+  "batch": "h094",
+  "format": "pain",
+  "slot": "2026-12-24 13",
+  "queued_as": "ceb489eaf69a",
+  "length": 11.1,
+  "warnings": [],
+  "beats": {
+    "dur": 11.1,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.05
+      ],
+      [
+        "b",
+        6.05,
+        8.0
+      ],
+      [
+        "c",
+        8.0,
+        11.1
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.3
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 8.0,
+      "outro": 10.3
+    }
+  },
+  "sent_at": "2026-12-24T13:12:15+02:00"
+}
