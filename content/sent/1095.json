@@ -1,0 +1,35 @@
+{
+  "reel": 1095,
+  "name": "reel-h095-pick-key-for-partners",
+  "batch": "h095",
+  "format": "pick",
+  "slot": "2026-12-24 20",
+  "queued_as": "de62a5b800b9",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.3
+      ],
+      [
+        "b",
+        4.3,
+        13.8
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      13.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.3,
+      "outro": 10.9
+    }
+  },
+  "sent_at": "2026-12-24T20:10:35+02:00"
+}
