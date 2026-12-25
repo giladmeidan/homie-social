@@ -1,0 +1,33 @@
+{
+  "reel": 1097,
+  "name": "reel-h097-feature-mi-mat-im-lakise",
+  "batch": "h097",
+  "format": "feature",
+  "slot": "2026-12-25 20",
+  "queued_as": "a66c3ece5ce7",
+  "length": 13.4,
+  "warnings": [],
+  "beats": {
+    "dur": 13.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.4
+      ],
+      [
+        "b",
+        5.4,
+        13.4
+      ]
+    ],
+    "endcard": 12.0,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.4,
+      "outro": 12.0
+    }
+  },
+  "sent_at": "2026-12-25T20:11:08+02:00"
+}
