@@ -1,0 +1,35 @@
+{
+  "reel": 1099,
+  "name": "reel-h099-pick-laundry-rack",
+  "batch": "h099",
+  "format": "pick",
+  "slot": "2026-12-26 20",
+  "queued_as": "747e7095251a",
+  "length": 13.4,
+  "warnings": [],
+  "beats": {
+    "dur": 13.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.8
+      ],
+      [
+        "b",
+        4.8,
+        13.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.6
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.8,
+      "outro": 10.65
+    }
+  },
+  "sent_at": "2026-12-26T20:09:56+02:00"
+}
