@@ -1,0 +1,33 @@
+{
+  "reel": 1098,
+  "name": "reel-h098-feature-pole-note",
+  "batch": "h098",
+  "format": "feature",
+  "slot": "2026-12-26 13",
+  "queued_as": "743b4fb63b84",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.2
+      ],
+      [
+        "b",
+        6.2,
+        13.8
+      ]
+    ],
+    "endcard": 12.4,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.2,
+      "outro": 12.4
+    }
+  },
+  "sent_at": "2026-12-26T13:10:37+02:00"
+}
