@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T22:10:41.310Z",
+  "generated_at": "2026-12-26T16:38:24.957Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
       "typical_day1": 66,
-      "median_watch_s": 3.9
+      "median_watch_s": 3.7
     },
     "tiktok": {
       "followers": 12,
-      "typical_day1": 313
+      "typical_day1": 314
     }
   },
   "formats": [
@@ -39,6 +39,18 @@
       "flag": null
     },
     {
+      "format": "Pain point",
+      "made": 8,
+      "published": 4,
+      "rejected": 0,
+      "ig_vs_typical": 1.1,
+      "tiktok_vs_typical": null,
+      "ig_avg_watch_s": 4.3,
+      "ig_skip_rate": 0.64,
+      "under_typical_in_a_row": 0,
+      "flag": null
+    },
+    {
       "format": "Roommate moment",
       "made": 13,
       "published": 6,
@@ -51,20 +63,8 @@
       "flag": null
     },
     {
-      "format": "Pain point",
-      "made": 9,
-      "published": 5,
-      "rejected": 0,
-      "ig_vs_typical": 0.58,
-      "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 4.5,
-      "ig_skip_rate": 0.58,
-      "under_typical_in_a_row": 0,
-      "flag": null
-    },
-    {
       "format": "Feature / promo",
-      "made": 13,
+      "made": 14,
       "published": 7,
       "rejected": 0,
       "ig_vs_typical": 0.47,
@@ -111,6 +111,16 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H98 · Feature / promo · פתק על עמוד",
+      "format": "Feature / promo",
+      "status": "pending_approval",
+      "created": "2026-12-26T11:10:32.996Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H97 · Feature / promo · מי מתאים לכיסא",
       "format": "Feature / promo",
@@ -975,26 +985,6 @@
         "reach": 19,
         "avg_watch_s": 3.2,
         "skip_rate": 0.74,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H38 · Pain point · אותה פסקה, פעם עשרים",
-      "format": "Pain point",
-      "status": "published",
-      "created": "2026-11-26T11:35:34.141Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 11,
-        "vs_typical": 0.17,
-        "views": 11,
-        "reach": 7,
-        "avg_watch_s": 4.5,
-        "skip_rate": 0.57,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
         "comments_per_1000": 0
