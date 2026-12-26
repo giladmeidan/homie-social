@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T16:38:24.957Z",
+  "generated_at": "2026-12-26T21:04:31.551Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
       "typical_day1": 66,
-      "median_watch_s": 3.7
+      "median_watch_s": 3.9
     },
     "tiktok": {
       "followers": 12,
-      "typical_day1": 314
+      "typical_day1": 318
     }
   },
   "formats": [
@@ -29,11 +29,11 @@
     {
       "format": "Pick one",
       "made": 17,
-      "published": 9,
+      "published": 8,
       "rejected": 0,
-      "ig_vs_typical": 2,
+      "ig_vs_typical": 2.01,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 4.7,
+      "ig_avg_watch_s": 5,
       "ig_skip_rate": 0.68,
       "under_typical_in_a_row": 0,
       "flag": null
@@ -111,6 +111,16 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H99 · Pick one · כמה זמן הכביסה על המתלה",
+      "format": "Pick one",
+      "status": "pending_approval",
+      "created": "2026-12-26T18:09:52.326Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H98 · Feature / promo · פתק על עמוד",
       "format": "Feature / promo",
@@ -965,26 +975,6 @@
         "reach": 112,
         "avg_watch_s": 4.4,
         "skip_rate": 0.63,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H39 · Pick one · מה השכנים שומעים מכם",
-      "format": "Pick one",
-      "status": "published",
-      "created": "2026-11-26T18:12:20.074Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 20,
-        "vs_typical": 0.3,
-        "views": 24,
-        "reach": 19,
-        "avg_watch_s": 3.2,
-        "skip_rate": 0.74,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
         "comments_per_1000": 0
