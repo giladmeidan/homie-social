@@ -1,0 +1,16 @@
+{
+ "batch": "h100",
+ "reels": [
+  {
+   "reel": 1100,
+   "episode": "r1100",
+   "name": "reel-h100-feature-two-flats-one-evening",
+   "title": "ריל H100 · Feature / promo · שתי דירות, ערב אחד",
+   "caption": "שלחו למי שרואים שתי דירות בערב.\nשתי מודעות, שתיהן ״רק ב-18:00״, וערב פנוי אחד. בהומי בוחרים שעה פנויה לסיור בכל דירה, וחיפוש דירה בלי תיווך נכנס לערב אחד.\nהקישור לרשימת ההמתנה בביו\nhttps://homie-waitlist.pages.dev\n#homie #הומי #סיור_בדירה #דירה_להשכרה",
+   "at": null,
+   "format": "feature",
+   "slot": "2026-12-27 13",
+   "replaces": null
+  }
+ ]
+}
