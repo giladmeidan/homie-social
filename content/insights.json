@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-27T17:05:45.808Z",
+  "generated_at": "2026-12-27T21:35:18.203Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
       "typical_day1": 66,
-      "median_watch_s": 3.7
+      "median_watch_s": 3.9
     },
     "tiktok": {
       "followers": 12,
-      "typical_day1": 314
+      "typical_day1": 318
     }
   },
   "formats": [
     {
       "format": "Renting smart story",
-      "made": 4,
+      "made": 5,
       "published": 1,
       "rejected": 1,
       "ig_vs_typical": 2.12,
@@ -64,13 +64,13 @@
     },
     {
       "format": "Feature / promo",
-      "made": 15,
-      "published": 7,
+      "made": 14,
+      "published": 6,
       "rejected": 0,
-      "ig_vs_typical": 0.47,
+      "ig_vs_typical": 0.39,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 3.3,
-      "ig_skip_rate": 0.68,
+      "ig_avg_watch_s": 3.2,
+      "ig_skip_rate": 0.69,
       "under_typical_in_a_row": 0,
       "flag": null
     },
@@ -111,6 +111,16 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H101 · Renting smart story · הפיקדון? איפה ההעברה",
+      "format": "Renting smart story",
+      "status": "pending_approval",
+      "created": "2026-12-27T18:09:52.603Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H100 · Feature / promo · שתי דירות, ערב אחד",
       "format": "Feature / promo",
@@ -944,26 +954,6 @@
         "views": 12,
         "reach": 10,
         "avg_watch_s": 3.6,
-        "skip_rate": 0.67,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H41 · Feature / promo · סיורים בשעות שלכם",
-      "format": "Feature / promo",
-      "status": "published",
-      "created": "2026-11-27T18:16:01.848Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 116,
-        "vs_typical": 1.76,
-        "views": 116,
-        "reach": 103,
-        "avg_watch_s": 3.3,
         "skip_rate": 0.67,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
