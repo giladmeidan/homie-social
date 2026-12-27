@@ -1,0 +1,33 @@
+{
+  "reel": 1100,
+  "name": "reel-h100-feature-two-flats-one-evening",
+  "batch": "h100",
+  "format": "feature",
+  "slot": "2026-12-27 13",
+  "queued_as": "c6670e553fc2",
+  "length": 13.7,
+  "warnings": [],
+  "beats": {
+    "dur": 13.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.2
+      ],
+      [
+        "b",
+        6.2,
+        13.7
+      ]
+    ],
+    "endcard": 12.3,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.2,
+      "outro": 12.3
+    }
+  },
+  "sent_at": "2026-12-27T13:11:16+02:00"
+}
