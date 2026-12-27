@@ -1,0 +1,35 @@
+{
+  "reel": 1101,
+  "name": "reel-h101-smart-deposit-search",
+  "batch": "h101",
+  "format": "smart",
+  "slot": "2026-12-27 20",
+  "queued_as": "4d46df4fb4ef",
+  "length": 13.2,
+  "warnings": [],
+  "beats": {
+    "dur": 13.2,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        6.2
+      ],
+      [
+        "b",
+        6.2,
+        13.2
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.3
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.2,
+      "outro": 8.4
+    }
+  },
+  "sent_at": "2026-12-27T20:09:57+02:00"
+}
