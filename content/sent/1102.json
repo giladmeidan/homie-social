@@ -1,0 +1,35 @@
+{
+  "reel": 1102,
+  "name": "reel-h102-pick-spare-key",
+  "batch": "h102",
+  "format": "pick",
+  "slot": "2026-12-28 13",
+  "queued_as": "0dd41968e550",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.9
+      ],
+      [
+        "b",
+        4.9,
+        13.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      12.9
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.9,
+      "outro": 11.15
+    }
+  },
+  "sent_at": "2026-12-28T13:10:59+02:00"
+}
