@@ -1,0 +1,35 @@
+{
+  "reel": 1104,
+  "name": "reel-h104-pain-ani-aadken",
+  "batch": "h104",
+  "format": "pain",
+  "slot": "2026-12-29 13",
+  "queued_as": "3156d0ba967a",
+  "length": 10.9,
+  "warnings": [],
+  "beats": {
+    "dur": 10.9,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        7.2
+      ],
+      [
+        "b",
+        7.2,
+        10.9
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.0
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.2,
+      "outro": 10.0
+    }
+  },
+  "sent_at": "2026-12-29T13:10:24+02:00"
+}
