@@ -1,0 +1,35 @@
+{
+  "reel": 1105,
+  "name": "reel-h105-roommate-cushions",
+  "batch": "h105",
+  "format": "roommate",
+  "slot": "2026-12-29 20",
+  "queued_as": "61e604352236",
+  "length": 10.7,
+  "warnings": [],
+  "beats": {
+    "dur": 10.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.6
+      ],
+      [
+        "b",
+        4.6,
+        10.7
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.7
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.3,
+      "outro": 9.7
+    }
+  },
+  "sent_at": "2026-12-29T20:10:34+02:00"
+}
