@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-29T18:17:06.843Z",
+  "generated_at": "2026-12-30T17:59:19.153Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
-      "typical_day1": 66,
-      "median_watch_s": 4
+      "typical_day1": 55,
+      "median_watch_s": 3.7
     },
     "tiktok": {
       "followers": 12,
-      "typical_day1": 322
+      "typical_day1": 324
     }
   },
   "formats": [
     {
       "format": "Pick one",
       "made": 17,
-      "published": 7,
+      "published": 6,
       "rejected": 0,
-      "ig_vs_typical": 2,
+      "ig_vs_typical": 2.33,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 4.7,
+      "ig_avg_watch_s": 4.9,
       "ig_skip_rate": 0.68,
       "under_typical_in_a_row": 0,
       "flag": null
@@ -31,7 +31,7 @@
       "made": 9,
       "published": 4,
       "rejected": 0,
-      "ig_vs_typical": 1.1,
+      "ig_vs_typical": 1.32,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 4.3,
       "ig_skip_rate": 0.64,
@@ -43,7 +43,7 @@
       "made": 12,
       "published": 4,
       "rejected": 0,
-      "ig_vs_typical": 0.74,
+      "ig_vs_typical": 0.88,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.2,
       "ig_skip_rate": 0.69,
@@ -55,7 +55,7 @@
       "made": 14,
       "published": 5,
       "rejected": 1,
-      "ig_vs_typical": 0.55,
+      "ig_vs_typical": 0.65,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3,
       "ig_skip_rate": 0.8,
@@ -67,7 +67,7 @@
       "made": 4,
       "published": 1,
       "rejected": 1,
-      "ig_vs_typical": 0.27,
+      "ig_vs_typical": 0.33,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.9,
       "ig_skip_rate": 0.65,
@@ -111,6 +111,16 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H106 · Pick one · מכונה אחת, איך מכבסים",
+      "format": "Pick one",
+      "status": "pending_approval",
+      "created": "2026-12-30T11:11:07.594Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H105 · Roommate moment · שלוש כריות",
       "format": "Roommate moment",
@@ -480,7 +490,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 134,
-        "vs_typical": 2.03,
+        "vs_typical": 2.44,
         "views": 135,
         "reach": 108,
         "avg_watch_s": 5.5,
@@ -510,7 +520,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 148,
-        "vs_typical": 2.24,
+        "vs_typical": 2.69,
         "views": 152,
         "reach": 121,
         "avg_watch_s": 5.9,
@@ -530,7 +540,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 125,
-        "vs_typical": 1.89,
+        "vs_typical": 2.27,
         "views": 126,
         "reach": 101,
         "avg_watch_s": 4.6,
@@ -560,7 +570,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 25,
-        "vs_typical": 0.38,
+        "vs_typical": 0.45,
         "views": 28,
         "reach": 25,
         "avg_watch_s": 1.8,
@@ -580,7 +590,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 142,
-        "vs_typical": 2.15,
+        "vs_typical": 2.58,
         "views": 146,
         "reach": 107,
         "avg_watch_s": 5.2,
@@ -600,7 +610,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 107,
-        "vs_typical": 1.62,
+        "vs_typical": 1.95,
         "views": 109,
         "reach": 89,
         "avg_watch_s": 4,
@@ -620,7 +630,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 35,
-        "vs_typical": 0.53,
+        "vs_typical": 0.64,
         "views": 36,
         "reach": 28,
         "avg_watch_s": 3,
@@ -640,7 +650,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 132,
-        "vs_typical": 2,
+        "vs_typical": 2.4,
         "views": 133,
         "reach": 103,
         "avg_watch_s": 6.3,
@@ -670,7 +680,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 20,
-        "vs_typical": 0.3,
+        "vs_typical": 0.36,
         "views": 21,
         "reach": 15,
         "avg_watch_s": 1.4,
@@ -690,7 +700,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 134,
-        "vs_typical": 2.03,
+        "vs_typical": 2.44,
         "views": 137,
         "reach": 110,
         "avg_watch_s": 5.3,
@@ -710,7 +720,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 31,
-        "vs_typical": 0.47,
+        "vs_typical": 0.56,
         "views": 33,
         "reach": 27,
         "avg_watch_s": 3,
@@ -730,7 +740,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 66,
-        "vs_typical": 1,
+        "vs_typical": 1.2,
         "views": 67,
         "reach": 56,
         "avg_watch_s": 3.4,
@@ -750,7 +760,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 36,
-        "vs_typical": 0.55,
+        "vs_typical": 0.65,
         "views": 39,
         "reach": 30,
         "avg_watch_s": 2.9,
@@ -770,7 +780,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 124,
-        "vs_typical": 1.88,
+        "vs_typical": 2.25,
         "views": 126,
         "reach": 112,
         "avg_watch_s": 3.4,
@@ -790,7 +800,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 38,
-        "vs_typical": 0.58,
+        "vs_typical": 0.69,
         "views": 41,
         "reach": 30,
         "avg_watch_s": 4.9,
@@ -810,7 +820,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 18,
-        "vs_typical": 0.27,
+        "vs_typical": 0.33,
         "views": 19,
         "reach": 16,
         "avg_watch_s": 3.9,
@@ -830,7 +840,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 66,
-        "vs_typical": 1,
+        "vs_typical": 1.2,
         "views": 66,
         "reach": 51,
         "avg_watch_s": 4.6,
@@ -850,7 +860,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 27,
-        "vs_typical": 0.41,
+        "vs_typical": 0.49,
         "views": 28,
         "reach": 20,
         "avg_watch_s": 3.2,
@@ -870,7 +880,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 8,
-        "vs_typical": 0.12,
+        "vs_typical": 0.15,
         "views": 8,
         "reach": 6,
         "avg_watch_s": 2.1,
@@ -890,31 +900,11 @@
       "reject_note": null,
       "instagram": {
         "day1": 44,
-        "vs_typical": 0.67,
+        "vs_typical": 0.8,
         "views": 46,
         "reach": 41,
         "avg_watch_s": 2.9,
         "skip_rate": 0.8,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H46 · Pick one · מה עושים עם החורים בקיר",
-      "format": "Pick one",
-      "status": "published",
-      "created": "2026-11-30T11:11:41.341Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 133,
-        "vs_typical": 2.02,
-        "views": 133,
-        "reach": 105,
-        "avg_watch_s": 4.7,
-        "skip_rate": 0.72,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
         "comments_per_1000": 0
