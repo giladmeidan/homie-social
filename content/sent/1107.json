@@ -1,0 +1,35 @@
+{
+  "reel": 1107,
+  "name": "reel-h107-experiment-window-10s",
+  "batch": "h107",
+  "format": "experiment",
+  "slot": "2026-12-30 20",
+  "queued_as": "d6a1c3ae5466",
+  "length": 10.4,
+  "warnings": [],
+  "beats": {
+    "dur": 10.4,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.4
+      ],
+      [
+        "b",
+        4.4,
+        10.4
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.65
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 4.4,
+      "outro": 7.9
+    }
+  },
+  "sent_at": "2026-12-30T20:10:29+02:00"
+}
