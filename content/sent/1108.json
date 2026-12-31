@@ -1,0 +1,40 @@
+{
+  "reel": 1108,
+  "name": "reel-h108-pain-thirty-applications",
+  "batch": "h108",
+  "format": "pain",
+  "slot": "2026-12-31 13",
+  "queued_as": "36aa612ee603",
+  "length": 11.7,
+  "warnings": [],
+  "beats": {
+    "dur": 11.7,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.4
+      ],
+      [
+        "b",
+        4.4,
+        7.0
+      ],
+      [
+        "c",
+        7.0,
+        11.7
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      10.8
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 7.0,
+      "outro": 10.8
+    }
+  },
+  "sent_at": "2026-12-31T13:11:17+02:00"
+}
