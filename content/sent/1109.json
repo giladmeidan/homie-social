@@ -1,0 +1,35 @@
+{
+  "reel": 1109,
+  "name": "reel-h109-pick-spare-key-neighbours",
+  "batch": "h109",
+  "format": "pick",
+  "slot": "2026-12-31 20",
+  "queued_as": "9f17e75e0b7c",
+  "length": 13.8,
+  "warnings": [],
+  "beats": {
+    "dur": 13.8,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.25
+      ],
+      [
+        "b",
+        5.25,
+        13.8
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      13.05
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.25,
+      "outro": 11.1
+    }
+  },
+  "sent_at": "2026-12-31T20:11:21+02:00"
+}
