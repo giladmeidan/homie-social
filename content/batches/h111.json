@@ -1,0 +1,16 @@
+{
+ "batch": "h111",
+ "reels": [
+  {
+   "reel": 1111,
+   "episode": "r1111",
+   "name": "reel-h111-feature-who-writes-first",
+   "title": "ריל H111 · Feature / promo · מה כותבים ראשון",
+   "caption": "מה כותבים ראשון? מספר.\nהצ׳אט עם מי שפנו לחדר נפתח, ושלושה שותפים מתווכחים על ההודעה הראשונה.\nבהומי, צ׳אט נפתח רק בלייק הדדי, גם כשמפרסמים חדר בדירת שותפים.\nהקישור לרשימת ההמתנה בביו\nhttps://homie-waitlist.pages.dev\n#homie #הומי #דירתשותפים #שותפים",
+   "at": null,
+   "format": "feature",
+   "slot": "2027-01-01 20",
+   "replaces": null
+  }
+ ]
+}
