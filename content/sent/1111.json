@@ -1,0 +1,33 @@
+{
+  "reel": 1111,
+  "name": "reel-h111-feature-who-writes-first",
+  "batch": "h111",
+  "format": "feature",
+  "slot": "2027-01-01 20",
+  "queued_as": "242204b6032e",
+  "length": 13.6,
+  "warnings": [],
+  "beats": {
+    "dur": 13.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        5.3
+      ],
+      [
+        "b",
+        5.3,
+        13.6
+      ]
+    ],
+    "endcard": 12.2,
+    "wordmarks": [],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 5.3,
+      "outro": 12.2
+    }
+  },
+  "sent_at": "2027-01-01T20:10:37+02:00"
+}
