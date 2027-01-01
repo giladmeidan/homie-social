@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T18:07:24.811Z",
+  "generated_at": "2027-01-01T18:29:33.838Z",
   "window_days": 30,
   "how_to_read": "vs_typical = first-day views divided by the account's typical reel (1 = typical). Under about 100 views a reel, single-reel differences are mostly noise: trust formats, not reels.",
   "accounts": {
     "instagram": {
       "followers": 13,
-      "typical_day1": 66,
+      "typical_day1": 86.5,
       "median_watch_s": 4
     },
     "tiktok": {
@@ -17,12 +17,12 @@
     {
       "format": "Pick one",
       "made": 17,
-      "published": 6,
+      "published": 5,
       "rejected": 0,
-      "ig_vs_typical": 1.94,
+      "ig_vs_typical": 1.53,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 4.9,
-      "ig_skip_rate": 0.68,
+      "ig_avg_watch_s": 5.3,
+      "ig_skip_rate": 0.67,
       "under_typical_in_a_row": 0,
       "flag": null
     },
@@ -31,7 +31,7 @@
       "made": 9,
       "published": 3,
       "rejected": 0,
-      "ig_vs_typical": 1.62,
+      "ig_vs_typical": 1.24,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 4.6,
       "ig_skip_rate": 0.58,
@@ -40,10 +40,10 @@
     },
     {
       "format": "Feature / promo",
-      "made": 12,
+      "made": 13,
       "published": 4,
       "rejected": 0,
-      "ig_vs_typical": 0.74,
+      "ig_vs_typical": 0.56,
       "tiktok_vs_typical": null,
       "ig_avg_watch_s": 3.2,
       "ig_skip_rate": 0.69,
@@ -53,25 +53,25 @@
     {
       "format": "Roommate moment",
       "made": 13,
-      "published": 4,
+      "published": 3,
       "rejected": 1,
-      "ig_vs_typical": 0.54,
+      "ig_vs_typical": 0.42,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 3.1,
-      "ig_skip_rate": 0.76,
+      "ig_avg_watch_s": 3,
+      "ig_skip_rate": 0.86,
       "under_typical_in_a_row": 0,
       "flag": null
     },
     {
       "format": "Experiment",
-      "made": 5,
-      "published": 1,
+      "made": 4,
+      "published": 0,
       "rejected": 1,
-      "ig_vs_typical": 0.27,
+      "ig_vs_typical": null,
       "tiktok_vs_typical": null,
-      "ig_avg_watch_s": 3.9,
-      "ig_skip_rate": 0.65,
-      "under_typical_in_a_row": 1,
+      "ig_avg_watch_s": null,
+      "ig_skip_rate": null,
+      "under_typical_in_a_row": 0,
       "flag": null
     },
     {
@@ -111,6 +111,36 @@
     }
   ],
   "reels": [
+    {
+      "title": "ריל H111 · Feature / promo · מה כותבים ראשון",
+      "format": "Feature / promo",
+      "status": "pending_approval",
+      "created": "2027-01-01T18:10:32.891Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
+      "title": "ריל H110 · Roommate moment · המדיח נקי, הכיור מלא",
+      "format": "Roommate moment",
+      "status": "pending_approval",
+      "created": "2027-01-01T11:10:46.091Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
+    {
+      "title": "ריל H109 · Pick one · הרזרבי אצל השכנים, מה מחזירים",
+      "format": "Pick one",
+      "status": "pending_approval",
+      "created": "2026-12-31T18:11:17.981Z",
+      "reject_reason": null,
+      "reject_note": null,
+      "instagram": null,
+      "tiktok": null
+    },
     {
       "title": "ריל H108 · Pain point · 30 פניות, אפס תשובות",
       "format": "Pain point",
@@ -510,7 +540,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 134,
-        "vs_typical": 2.03,
+        "vs_typical": 1.55,
         "views": 135,
         "reach": 108,
         "avg_watch_s": 5.5,
@@ -540,7 +570,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 148,
-        "vs_typical": 2.24,
+        "vs_typical": 1.71,
         "views": 152,
         "reach": 121,
         "avg_watch_s": 5.9,
@@ -560,7 +590,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 125,
-        "vs_typical": 1.89,
+        "vs_typical": 1.45,
         "views": 126,
         "reach": 101,
         "avg_watch_s": 4.6,
@@ -590,7 +620,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 25,
-        "vs_typical": 0.38,
+        "vs_typical": 0.29,
         "views": 28,
         "reach": 25,
         "avg_watch_s": 1.8,
@@ -610,7 +640,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 142,
-        "vs_typical": 2.15,
+        "vs_typical": 1.64,
         "views": 146,
         "reach": 107,
         "avg_watch_s": 5.2,
@@ -630,7 +660,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 107,
-        "vs_typical": 1.62,
+        "vs_typical": 1.24,
         "views": 109,
         "reach": 89,
         "avg_watch_s": 4,
@@ -650,7 +680,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 35,
-        "vs_typical": 0.53,
+        "vs_typical": 0.4,
         "views": 36,
         "reach": 28,
         "avg_watch_s": 3,
@@ -670,7 +700,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 132,
-        "vs_typical": 2,
+        "vs_typical": 1.53,
         "views": 133,
         "reach": 103,
         "avg_watch_s": 6.3,
@@ -700,7 +730,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 20,
-        "vs_typical": 0.3,
+        "vs_typical": 0.23,
         "views": 21,
         "reach": 15,
         "avg_watch_s": 1.4,
@@ -720,7 +750,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 134,
-        "vs_typical": 2.03,
+        "vs_typical": 1.55,
         "views": 137,
         "reach": 110,
         "avg_watch_s": 5.3,
@@ -740,7 +770,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 31,
-        "vs_typical": 0.47,
+        "vs_typical": 0.36,
         "views": 33,
         "reach": 27,
         "avg_watch_s": 3,
@@ -760,7 +790,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 66,
-        "vs_typical": 1,
+        "vs_typical": 0.76,
         "views": 67,
         "reach": 56,
         "avg_watch_s": 3.4,
@@ -780,7 +810,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 36,
-        "vs_typical": 0.55,
+        "vs_typical": 0.42,
         "views": 39,
         "reach": 30,
         "avg_watch_s": 2.9,
@@ -800,7 +830,7 @@
       "reject_note": null,
       "instagram": {
         "day1": 124,
-        "vs_typical": 1.88,
+        "vs_typical": 1.43,
         "views": 126,
         "reach": 112,
         "avg_watch_s": 3.4,
@@ -820,71 +850,11 @@
       "reject_note": null,
       "instagram": {
         "day1": 38,
-        "vs_typical": 0.58,
+        "vs_typical": 0.44,
         "views": 41,
         "reach": 30,
         "avg_watch_s": 4.9,
         "skip_rate": 0.57,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H51 · Experiment · בוקר שבת, איזו עיר אתם",
-      "format": "Experiment",
-      "status": "published",
-      "created": "2026-12-02T18:10:32.594Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 18,
-        "vs_typical": 0.27,
-        "views": 19,
-        "reach": 16,
-        "avg_watch_s": 3.9,
-        "skip_rate": 0.65,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H50 · Pick one · איפה מכונת הכביסה",
-      "format": "Pick one",
-      "status": "published",
-      "created": "2026-12-02T11:10:17.013Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 66,
-        "vs_typical": 1,
-        "views": 66,
-        "reach": 51,
-        "avg_watch_s": 4.6,
-        "skip_rate": 0.69,
-        "shares_per_1000": 0,
-        "saves_per_1000": 0,
-        "comments_per_1000": 0
-      },
-      "tiktok": null
-    },
-    {
-      "title": "ריל H49 · Roommate moment · המדף של כולם",
-      "format": "Roommate moment",
-      "status": "published",
-      "created": "2026-12-01T18:14:44.017Z",
-      "reject_reason": null,
-      "reject_note": null,
-      "instagram": {
-        "day1": 27,
-        "vs_typical": 0.41,
-        "views": 28,
-        "reach": 20,
-        "avg_watch_s": 3.2,
-        "skip_rate": 0.64,
         "shares_per_1000": 0,
         "saves_per_1000": 0,
         "comments_per_1000": 0
