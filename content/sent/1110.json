@@ -1,0 +1,35 @@
+{
+  "reel": 1110,
+  "name": "reel-h110-roommate-dishwasher-clean-sink-full",
+  "batch": "h110",
+  "format": "roommate",
+  "slot": "2027-01-01 13",
+  "queued_as": "07630f75c8e5",
+  "length": 10.6,
+  "warnings": [],
+  "beats": {
+    "dur": 10.6,
+    "scenes": [
+      [
+        "a",
+        0.0,
+        4.6
+      ],
+      [
+        "b",
+        4.6,
+        10.6
+      ]
+    ],
+    "endcard": null,
+    "wordmarks": [
+      9.7
+    ],
+    "stretch": 1.0,
+    "declared": {
+      "payoff": 6.6,
+      "outro": 9.7
+    }
+  },
+  "sent_at": "2027-01-01T13:10:50+02:00"
+}
